@@ -1,0 +1,1 @@
+![lion](https://blooket.s3.us-east-2.amazonaws.com/blooks/safari/lion.svg)
